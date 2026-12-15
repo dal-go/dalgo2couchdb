@@ -8,7 +8,7 @@ jobs:
     timeout-minutes: 15
     services:
       couchdb:
-        image: apache/couchdb:3.5.4@sha256:76140d09c1ecd30f47569faedb4e473e83a3b648a7862445a4bce51a099d9bf9
+        image: apache/couchdb:3.5.4@sha256:b9cf90a577feace24781abd1c50b4094c275113d966952313e01b40d3aa559f1
         env:
           COUCHDB_USER: datatug-admin
           COUCHDB_PASSWORD: datatug-test-admin
